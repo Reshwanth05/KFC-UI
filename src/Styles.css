@@ -1,0 +1,406 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+  font-family: Arial, sans-serif;
+}
+
+
+.top-strip {
+  background-color: white;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  position: relative;
+}
+
+.top-strip-text {
+  font-size: 14px;
+  color: #000;
+  font-weight: 500;
+}
+
+.top-strip-button {
+  position: absolute;
+  right: 20px;
+  background-color: white;
+  color: black;
+  border: 2px solid black;
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.top-strip-button:hover {
+  background-color: #eee;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 64px;
+  background: #ffffff;
+  border-bottom: 1px solid #ececec;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.kfc-logo {
+  height: 36px;
+  width: auto;
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-item {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000;
+  cursor: pointer;
+  transition: color 0.25s ease;
+}
+
+.nav-item:hover {
+  color: #e4002b;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.signin-btn,
+.cart-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #000;
+}
+
+.signin-icon {
+  height: 24px;
+  width: 24px;
+}
+
+.divider {
+  height: 26px;
+  width: 1px;
+  background: #dcdcdc;
+}
+
+.cart-icon {
+  height: 28px;
+  width: 28px;
+  position: relative;
+}
+
+.cart-btn {
+  position: relative;
+}
+
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: #e4002b;
+  color: #fff;
+  font-size: 12px;
+  line-height: 14px;
+  font-weight: 600;
+  border-radius: 50%;
+  padding: 0 5px;
+  min-width: 18px;
+  text-align: center;
+}
+
+
+.order-strip {
+  background-color: #202124;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0;
+  position: relative !important;
+}
+
+.order-center-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.order-text {
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.order-button {
+  background-color: #e4002b;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.order-button:hover {
+  background-color: #c20025;
+}
+
+
+.sticky-wrapper {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background-color: white;
+}
+
+
+.main-banner {
+  width: 100%;
+  margin-top: 0;
+}
+
+.banner-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+.menu-section {
+  padding: 40px 40px;
+  background-color: #fff;
+  text-align: center;
+}
+
+.menu-heading {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 40px;
+}
+
+.menu-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.large-card {
+  flex: 1;
+  min-width: 250px;
+}
+
+.menu-right {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  min-width: 300px;
+}
+
+.menu-card {
+  background-color: #f9f9f9;
+  text-align: center;
+  padding-bottom: 10px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.menu-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  display: block;
+}
+.menu-card>p{
+  padding: 35px 20px;
+}
+
+
+.footer {
+  background-color: #1b1b1b;
+  color: white;
+  padding: 40px 60px 20px;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.footer-logo img {
+  width: 50px;
+  height: auto;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  flex: 1;
+  justify-content: space-between;
+}
+
+.footer-links div {
+  min-width: 160px;
+}
+
+.footer-links h4 {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  font-size: 13px;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+.footer-links li:hover {
+  text-decoration: underline;
+}
+
+.store-links img {
+  width: 120px;
+  margin-top: 10px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  margin-top: 30px;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+}
+
+.social-icons i {
+  margin-left: 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.social-icons i:hover {
+  color: #e4002b;
+}
+.allCardsArrange{
+    display: flex;
+    margin-left: 30px;
+}
+.card{
+    width: 310px;
+    background-color: #f8f7f5;
+    margin-left: 20px;
+    box-shadow: 0 4px 9px rgba(0, 0, 0, .15);;
+}
+.card>img{
+    width: 100%;
+}
+.card-body{
+    padding: 20px;
+    text-align: center;
+}
+.card-body>button{
+    padding: 10px 35px;
+    border-radius: 45px;
+    background-color: black;
+    color: white;
+}
+.cards{
+    width:1300px;
+    /* height: 850px; */
+    margin: 0 auto 50px;
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+
+}
+
+.cards .card{
+    width: 250px;
+    height: 250px;
+    background-color: #f8f7f5;
+}
+.cards .card h3{
+    text-align: center;
+    
+}
+
+.cards .card-1{
+    width: 550px;
+    height: 525px;
+}
+
+.cards .card-1 img{
+    width: 100%;
+}
+
+.card1-data{
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.8rem;
+    letter-spacing: -1.5px;
+}
+
+.card img{
+    width: 100%;
+}
+
+.card-data{
+    font-size: 0.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    letter-spacing: -1.2px;
+    height: 70px;
+}
+
+.cards .card-categories{
+    width: 100%;
+    display: flex;
+    height: 500px;
+    flex-wrap: wrap;
+}
